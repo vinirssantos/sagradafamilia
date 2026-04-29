@@ -1,5 +1,5 @@
 {
-	"name": "react-edge-demo",
+	"name": "sagradafamilia",
 	"dependencies": {
 		"@cloudflare/vitest-pool-workers": "^0.8.64",
 		"@radix-ui/react-label": "^2.1.7",
