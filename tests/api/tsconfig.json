@@ -1,0 +1,10 @@
+{
+	"extends": "../../.tsconfig/tsconfig.main.json",
+	"compilerOptions": {
+		"paths": {
+			"@/*": ["../../*"]
+		},
+		"types": ["@cloudflare/vitest-pool-workers", "../../worker-configuration.d.ts"]
+	},
+	"include": ["./**/*"]
+}
